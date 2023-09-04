@@ -1,0 +1,5 @@
+[PC-1: add commitlint configuration](https://github.com/kuzanatoliy/prettier-config/issues/3)
+
+[PC-2: add auto prettier installing script](https://github.com/kuzanatoliy/prettier-config/issues/4)
+
+[PC-3: add prettier configuration](https://github.com/kuzanatoliy/prettier-config/issues/5)
