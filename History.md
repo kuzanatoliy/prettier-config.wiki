@@ -1,9 +1,9 @@
-[PC-1: add commitlint configuration](https://github.com/kuzanatoliy/prettier-config/issues/3)
+[PC-1: add commitlint configuration](https://github.com/kuzanatoliy/prettier-config/issues/3) - Done
 
 [PC-2: add auto prettier installing script](https://github.com/kuzanatoliy/prettier-config/issues/4)
 
 [PC-3: add prettier configuration](https://github.com/kuzanatoliy/prettier-config/issues/5) - Done
 
-[PC-4: add quality gates to the pipeline](https://github.com/kuzanatoliy/prettier-config/issues/8)
+[PC-4: add quality gates to the pipeline](https://github.com/kuzanatoliy/prettier-config/issues/8) - Done
 
-[PC-5: remove husky from published package](https://github.com/kuzanatoliy/prettier-config/issues/9)
+[PC-5: remove husky from published package](https://github.com/kuzanatoliy/prettier-config/issues/9) - Done
