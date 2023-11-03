@@ -8,4 +8,4 @@
 
 [PC-5: remove husky from published package](https://github.com/kuzanatoliy/prettier-config/issues/9) - Done
 
-[PC-6: cjs extensions](https://github.com/kuzanatoliy/prettier-config/issues/12)
+[PC-6: cjs extensions](https://github.com/kuzanatoliy/prettier-config/issues/12) - Done
