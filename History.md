@@ -10,4 +10,6 @@
 
 [PC-6: cjs extensions](https://github.com/kuzanatoliy/prettier-config/issues/12) - Done
 
-[PC-7: add branch cleaning pipeline](https://github.com/kuzanatoliy/prettier-config/issues/14)
+[PC-7: add branch cleaning pipeline](https://github.com/kuzanatoliy/prettier-config/issues/14) - Done
+
+[PC-8: update dependencies (2024)](https://github.com/kuzanatoliy/prettier-config/issues/15) - Done
