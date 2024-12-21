@@ -13,3 +13,7 @@
 [PC-7: add branch cleaning pipeline](https://github.com/kuzanatoliy/prettier-config/issues/14) - Done
 
 [PC-8: update dependencies (2024)](https://github.com/kuzanatoliy/prettier-config/issues/15) - Done
+
+[PC-9: investigate updates and update dependencies](https://github.com/kuzanatoliy/prettier-config/issues/17)
+
+[PC-10: use permissions in pipelines](https://github.com/kuzanatoliy/prettier-config/issues/18)
