@@ -14,8 +14,8 @@
 
 [PC-8: update dependencies (2024)](https://github.com/kuzanatoliy/prettier-config/issues/15) - Done
 
-[PC-9: investigate updates and update dependencies](https://github.com/kuzanatoliy/prettier-config/issues/17)
+[PC-9: investigate updates and update dependencies](https://github.com/kuzanatoliy/prettier-config/issues/17) - Done
 
-[PC-10: use permissions in pipelines](https://github.com/kuzanatoliy/prettier-config/issues/18)
+[PC-10: use permissions in pipelines](https://github.com/kuzanatoliy/prettier-config/issues/18) - Done
 
-[PC-11: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/prettier-config/issues/19)
+[PC-11: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/prettier-config/issues/19) - Done
