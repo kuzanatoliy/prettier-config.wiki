@@ -19,3 +19,5 @@
 [PC-10: use permissions in pipelines](https://github.com/kuzanatoliy/prettier-config/issues/18) - Done
 
 [PC-11: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/prettier-config/issues/19) - Done
+
+[PC-12: stabilize cleaning pipeline](https://github.com/kuzanatoliy/prettier-config/issues/22)
