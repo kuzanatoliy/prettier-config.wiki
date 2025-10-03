@@ -22,4 +22,4 @@
 
 [PC-12: stabilize cleaning pipeline](https://github.com/kuzanatoliy/prettier-config/issues/22)
 
-[PC-13: 2026 year infrastructure update](https://github.com/kuzanatoliy/prettier-config/issues/24)
+[PC-13: 2026 year infrastructure update](https://github.com/kuzanatoliy/prettier-config/issues/23)
