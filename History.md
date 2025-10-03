@@ -21,3 +21,5 @@
 [PC-11: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/prettier-config/issues/19) - Done
 
 [PC-12: stabilize cleaning pipeline](https://github.com/kuzanatoliy/prettier-config/issues/22)
+
+[PC-13: 2026 year infrastructure update](https://github.com/kuzanatoliy/prettier-config/issues/24)
