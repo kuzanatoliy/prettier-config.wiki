@@ -23,3 +23,5 @@
 [PC-12: stabilize cleaning pipeline](https://github.com/kuzanatoliy/prettier-config/issues/22)
 
 [PC-13: 2026 year infrastructure update](https://github.com/kuzanatoliy/prettier-config/issues/23)
+
+[PC-14: investigate updates for npm tokens](https://github.com/kuzanatoliy/prettier-config/issues/24)
